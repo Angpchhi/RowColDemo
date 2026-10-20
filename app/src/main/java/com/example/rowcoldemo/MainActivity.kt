@@ -40,6 +40,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun MainScreen(modifier: Modifier = Modifier) {
     Row(
+        verticalAlignment = Alignment.CenterVertically, // Центрируем по вертикали
         modifier = modifier.size(width = 400.dp, height = 200.dp) // Задаем размеры контейнера
     ) {
         TextCell("1")
